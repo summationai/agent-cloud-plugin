@@ -62,3 +62,14 @@ test('BOFF-3: no skill offers turning the builder off; the build skill says app_
   assert.match(build, /`app_builder_set` takes `enabled: true` only/);
   assert.match(build, /in the app's settings in the console \(Builder\)/);
 });
+
+test('DIR-1: no skill, reference or agent installs agc; each install mention sends the person to the Installing agc page instead', () => {
+  const root = resolve(dirname(new URL(import.meta.url).pathname), '..'), page = 'https://docs.agent.cloud/docs/getting-started/installing-agc';
+  const files = [...['setup', 'build-and-host', 'manage-app', 'canvas'].map(name => `skills/${name}/SKILL.md`), ...['connection', 'continuity', 'local-publishing'].map(name => `references/${name}.md`), 'agents/canvas-builder.md'];
+  for (const path of files) {
+    const text = readFileSync(join(root, path), 'utf8');
+    assert.doesNotMatch(text, /npm (?:i|install) (?:-g|--global)|curl [^\n`]*\|\s*(?:ba)?sh|irm [^\n`]*\|\s*iex|agent\.cloud\/(?:install|agc\.tgz)/, `${path} carries no unpinned install command`);
+    assert.doesNotMatch(text, /supported install\/update flow|returned installation|cannot be installed|CLI installation is unavailable/, `${path} does not ask for an install`);
+  }
+  for (const path of ['skills/setup/SKILL.md', 'skills/build-and-host/SKILL.md', 'references/local-publishing.md']) assert.ok(readFileSync(join(root, path), 'utf8').includes(page), `${path} links the install page`);
+});
