@@ -1,6 +1,6 @@
 {
   "name": "agent-cloud",
-  "version": "0.3.17",
+  "version": "0.3.18",
   "environment": "production",
   "target": "claude",
   "repository": "https://github.com/summationai/agent-cloud-plugin",
@@ -15,7 +15,7 @@
   },
   "files": {
     ".claude-plugin/plugin.json": {
-      "sha256": "0374ae7659e5ab6de49f20eaa7e8952c2684b418eab93522c614ec51d32ac221",
+      "sha256": "64b70e1e182c5bfab7abf2828e7e9acb77bbd5a75d754d08e41c1c6cacf3e501",
       "bytes": 1010
     },
     ".mcp.json": {
@@ -39,7 +39,7 @@
       "bytes": 98
     },
     "README.md": {
-      "sha256": "d7d787657885d2e64c39ec7a48522bfdde31e1f911df028565fb353fe48d5306",
+      "sha256": "67a9cd2c8b2390d262bb36d39e0040eef05269548339148b7554a7123ca58b51",
       "bytes": 5909
     },
     "agents/canvas-builder.md": {
@@ -59,8 +59,8 @@
       "bytes": 1847
     },
     "references/local-publishing.md": {
-      "sha256": "e8a6888ec25215b2c46fec9c31bea4fd5b1542f9c69ab488e2bc57617f40f4c1",
-      "bytes": 5800
+      "sha256": "eb9d826f853135702f8d793101bf73d5832ad9c17326d590eea10c88408292b0",
+      "bytes": 5832
     },
     "references/starters.json": {
       "sha256": "b6772a1d468bed0ce169d55231bdfd6f7e633c21bd61252b89f7153e6bd3dc30",
@@ -71,8 +71,8 @@
       "bytes": 3888
     },
     "skills/build-and-host/SKILL.md": {
-      "sha256": "02f4d2f4c6180b36a7b67a4d959279e0a0605a506b1d80d6092ccb05e66270f8",
-      "bytes": 16559
+      "sha256": "c110392a46de38195a71feb30436f3599a32ae0180a0ae1f1c254034ecc258d6",
+      "bytes": 16926
     },
     "skills/canvas/SKILL.md": {
       "sha256": "0db4cc8540fa260298a5be1e913b30815d52a89f80ebe9eb26ca3ee8f17e9734",
@@ -83,8 +83,8 @@
       "bytes": 6599
     },
     "skills/setup/SKILL.md": {
-      "sha256": "cbcbddcd9858e12edaddb1f040f12944dd5c3525df52bc079cfedd0ebec7781f",
-      "bytes": 14169
+      "sha256": "af5776ddaf2a48872c514a1304a9f89d42d5c25847f18f5975c0da7fad8f530f",
+      "bytes": 14277
     }
   }
 }

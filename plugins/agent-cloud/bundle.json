@@ -1,6 +1,6 @@
 {
   "name": "agent-cloud",
-  "version": "0.3.17",
+  "version": "0.3.18",
   "environment": "production",
   "target": "combined",
   "repository": "https://github.com/summationai/agent-cloud-plugin",
@@ -15,7 +15,7 @@
   },
   "files": {
     ".claude-plugin/plugin.json": {
-      "sha256": "0374ae7659e5ab6de49f20eaa7e8952c2684b418eab93522c614ec51d32ac221",
+      "sha256": "64b70e1e182c5bfab7abf2828e7e9acb77bbd5a75d754d08e41c1c6cacf3e501",
       "bytes": 1010
     },
     ".mcp.json": {
@@ -39,7 +39,7 @@
       "bytes": 98
     },
     "README.md": {
-      "sha256": "776d93d0b1378c0c4894a53d6e7110c09f23eb30e2df7e717c56d964ad4a1f60",
+      "sha256": "7ef80415e899d24b501367284a37b88ad7c0efa38f2003e59d26bf57487c3676",
       "bytes": 6560
     },
     "agents/canvas-builder.md": {
@@ -55,7 +55,7 @@
       "bytes": 299
     },
     "plugin.json": {
-      "sha256": "11c3e86c03d36139551365c3a6298dc7f4889f13a81ef6c8fa7b1cf5700c7ebe",
+      "sha256": "b7fe4d9b07ffba37a80280466de3b5c47ac84b0907562338eeeb185bf94145a1",
       "bytes": 1781
     },
     "references/connection.md": {
@@ -67,8 +67,8 @@
       "bytes": 1847
     },
     "references/local-publishing.md": {
-      "sha256": "e8a6888ec25215b2c46fec9c31bea4fd5b1542f9c69ab488e2bc57617f40f4c1",
-      "bytes": 5800
+      "sha256": "eb9d826f853135702f8d793101bf73d5832ad9c17326d590eea10c88408292b0",
+      "bytes": 5832
     },
     "references/starters.json": {
       "sha256": "b6772a1d468bed0ce169d55231bdfd6f7e633c21bd61252b89f7153e6bd3dc30",
@@ -83,8 +83,8 @@
       "bytes": 4163
     },
     "skills/build-and-host/SKILL.md": {
-      "sha256": "9b56c5e8a3ba6cc2d3d0e618bce6220c0853280b56888933966a384d544d1757",
-      "bytes": 17555
+      "sha256": "3b99d006a2ef80756d6630589ce747f39173a90a79be85bc7539a50e32e77ac2",
+      "bytes": 17922
     },
     "skills/canvas/SKILL.md": {
       "sha256": "0db4cc8540fa260298a5be1e913b30815d52a89f80ebe9eb26ca3ee8f17e9734",
@@ -95,8 +95,8 @@
       "bytes": 7595
     },
     "skills/setup/SKILL.md": {
-      "sha256": "90ddcbfdf6868eae4ae5fbf7ba28a9e64c616bd3dc62ebe76009ed231f68d7b2",
-      "bytes": 15165
+      "sha256": "3482829b383c1249d3730d58bc45a6df545705070e526f47b2ab3266ad1accb1",
+      "bytes": 15273
     }
   }
 }
