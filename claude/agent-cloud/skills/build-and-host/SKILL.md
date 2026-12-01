@@ -60,15 +60,15 @@ No install, update or Setup step rewrites app-owned `AGENTS.md`/`CLAUDE.md`, glo
 
 ```json
 {
-  "version": "v1.2.43",
-  "commit": "820b55934b823c1fe67532e73c369bf9eecfee0b",
-  "sha256": "4c498e7acdd7db9c06aaf5346d62a8520da87842b1289031d49c2fa525a1b1d9",
+  "version": "v1.2.51",
+  "commit": "6dc0d617f626ae0212cdb9f44b8f61575389b2cd",
+  "sha256": "70770b30f32893af9c05d42801e7fbced5f9093095ad442df8b7aa1e1e34fdbe",
   "stacks": [
     "typescript",
     "python"
   ],
   "repository": "https://github.com/summationai/agc-starters",
-  "archive_url": "https://github.com/summationai/agc-starters/releases/download/v1.2.43/starters-v1.2.43.tgz"
+  "archive_url": "https://github.com/summationai/agc-starters/releases/download/v1.2.51/starters-v1.2.51.tgz"
 }
 ```
 
