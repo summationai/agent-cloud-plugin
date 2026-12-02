@@ -1,11 +1,11 @@
 {
-  "version": "v1.2.51",
-  "commit": "6dc0d617f626ae0212cdb9f44b8f61575389b2cd",
-  "sha256": "70770b30f32893af9c05d42801e7fbced5f9093095ad442df8b7aa1e1e34fdbe",
+  "version": "v1.2.53",
+  "commit": "81aff1864b2c144a52fc308fed86f6d1331da374",
+  "sha256": "432ed4d0717fb0243510138eae819dff8bcfacc69c195db720b5d707c737c300",
   "stacks": [
     "typescript",
     "python"
   ],
   "repository": "https://github.com/summationai/agc-starters",
-  "archive_url": "https://github.com/summationai/agc-starters/releases/download/v1.2.51/starters-v1.2.51.tgz"
+  "archive_url": "https://github.com/summationai/agc-starters/releases/download/v1.2.53/starters-v1.2.53.tgz"
 }

@@ -63,7 +63,7 @@
       "bytes": 5832
     },
     "references/starters.json": {
-      "sha256": "b6772a1d468bed0ce169d55231bdfd6f7e633c21bd61252b89f7153e6bd3dc30",
+      "sha256": "da48d2e2bc4512259d3ea45452403d39531dcfd72be94c6594b7d0a76454eb1c",
       "bytes": 387
     },
     "references/why-agent-cloud.md": {
@@ -71,7 +71,7 @@
       "bytes": 3888
     },
     "skills/build-and-host/SKILL.md": {
-      "sha256": "c110392a46de38195a71feb30436f3599a32ae0180a0ae1f1c254034ecc258d6",
+      "sha256": "66b33f98031184ddb5b8b79e917e08966a5abeb05972ce216452edc37cb48190",
       "bytes": 16926
     },
     "skills/canvas/SKILL.md": {
