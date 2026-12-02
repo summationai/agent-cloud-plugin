@@ -1,6 +1,6 @@
 {
   "name": "@agentcloud/plugins",
-  "version": "0.3.17",
+  "version": "0.3.20",
   "private": true,
   "type": "module",
   "description": "Shared agent.cloud workflows and Claude/Codex plugin packages",

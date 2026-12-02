@@ -1,14 +1,14 @@
 {
   "protocol_version": "2026-10-27",
   "starters": {
-    "version": "v1.2.43",
-    "commit": "820b55934b823c1fe67532e73c369bf9eecfee0b",
-    "sha256": "4c498e7acdd7db9c06aaf5346d62a8520da87842b1289031d49c2fa525a1b1d9",
+    "version": "v1.2.56",
+    "commit": "803d7eab7b5e6079fddd6cee060627e534a6dc6a",
+    "sha256": "8a1f3c67947cbf6f7b405230ed2998a63773d696034f3042e3dbbe185e8f9674",
     "stacks": [
       "typescript",
       "python"
     ],
     "repository": "https://github.com/summationai/agc-starters",
-    "archive_url": "https://github.com/summationai/agc-starters/releases/download/v1.2.43/starters-v1.2.43.tgz"
+    "archive_url": "https://github.com/summationai/agc-starters/releases/download/v1.2.56/starters-v1.2.56.tgz"
   }
 }
