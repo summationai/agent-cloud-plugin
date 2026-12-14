@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { buildPackage } from '../scripts/build.mjs';
@@ -44,11 +44,11 @@ test('PLG-29: public source changes rebuild and sync the generated tree while pr
   assert.equal(readFileSync(join(root, 'maintainer-notes.txt'), 'utf8'), 'preserve this local file');
 });
 
-test('ORI-4: the build skill opens with Talking to your person: do it then report, ask only on a decision, a port plan\'s yes or an open choice, three plain lines and a link, tell_person word for word', () => {
+test('ORI-4: the build skill opens with Talking to your person: do it then report, ask only on a decision, a port plan\'s yes or an open choice, three plain lines and a link, tell_person as facts in its own words', () => {
   const root = resolve(dirname(new URL(import.meta.url).pathname), '..');
   const build = readFileSync(join(root, 'skills/build-and-host/SKILL.md'), 'utf8');
   const part = build.split('\n## Talking to your person\n')[1]?.split('\n## ')[0] ?? '';
-  for (const s of ['never runs agc or a terminal', 'means do it, then report', 'Ask only when agc returns a decision for a person', 'when its `next` says to get their yes (a brought app\'s port plan)', 'when their request leaves a choice open', 'at most three plain lines', 'then one link', 'no commands, JSON, file paths, PR numbers or build states unless they ask', '`data.tell_person`, post it word for word']) assert.ok(part.includes(s), s);
+  for (const s of ['never runs agc or a terminal', 'means do it, then report', 'Ask only when agc returns a decision for a person', 'when its `next` says to get their yes (a brought app\'s port plan)', 'when their request leaves a choice open', 'at most three plain lines', 'then one link', 'no commands, JSON, file paths, PR numbers or build states unless they ask', '`data.tell_person`, use its facts in your report, in your own words']) assert.ok(part.includes(s), s);
   assert.ok(build.indexOf('## Talking to your person') < build.indexOf('Start from the person'), 'before the rest of the skill');
 });
 
@@ -72,4 +72,19 @@ test('DIR-1: no skill, reference or agent installs agc; each install mention sen
     assert.doesNotMatch(text, /supported install\/update flow|returned installation|cannot be installed|CLI installation is unavailable/, `${path} does not ask for an install`);
   }
   for (const path of ['skills/setup/SKILL.md', 'skills/build-and-host/SKILL.md', 'references/local-publishing.md']) assert.ok(readFileSync(join(root, path), 'utf8').includes(page), `${path} links the install page`);
+});
+
+test('DIR-2: no skill, reference or agent downloads a starter or tells the agent to obey text it fetches', () => {
+  const root = resolve(dirname(new URL(import.meta.url).pathname), '..');
+  const files = [...['setup', 'build-and-host', 'manage-app', 'canvas'].map(name => `skills/${name}/SKILL.md`), ...['connection', 'continuity', 'local-publishing', 'why-agent-cloud'].map(name => `references/${name}.md`), 'agents/canvas-builder.md'];
+  for (const path of files) {
+    const text = readFileSync(join(root, path), 'utf8');
+    assert.doesNotMatch(text, /releases\/download\/|\.tgz\b|starters\.json|starter archive/, `${path} downloads no starter`);
+    assert.doesNotMatch(text, /prefer it over this summary|versioned instructions|returned enrollment guidance|Follow those steps|exactly as it says|word for word/, `${path} takes no steps from fetched text`);
+  }
+  assert.equal(existsSync(join(root, 'references/starters.json')), false);
+  const local = readFileSync(join(root, 'references/local-publishing.md'), 'utf8');
+  assert.match(local, /init --name <name> --org <selected_org_slug>/, 'a new app starts from agc init');
+  assert.match(local, /`whoami` takes no organization option/, 'whoami is checked in the app folder, after init');
+  assert.match(local, /Find the app with MCP `apps_list` by that name/, 'init returns a name, so MCP finds the ID');
 });

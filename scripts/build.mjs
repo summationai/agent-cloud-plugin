@@ -6,7 +6,7 @@ import { dirname, isAbsolute, join, posix, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { zipSync } from 'fflate';
 import { loadReleaseConfig, mcpReviewGaps } from './release-config.mjs';
-import { readArtifactZip, validateStartersPin, validateTarget } from './validate.mjs';
+import { readArtifactZip, validateTarget } from './validate.mjs';
 
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 const sources = [
@@ -44,9 +44,8 @@ export function buildPackage({ environment = 'production', out, sourceRoot = pac
     return readFileSync(source);
   };
   const { version } = JSON.parse(read('package.json').toString());
-  const { protocol_version: protocolVersion, starters } = JSON.parse(read('pins.json').toString());
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(protocolVersion)) throw Error('Invalid public protocol/starter pins.');
-  validateStartersPin(starters);
+  const { protocol_version: protocolVersion } = JSON.parse(read('pins.json').toString());
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(protocolVersion)) throw Error('Invalid public protocol pin.');
   if (typeof version !== 'string' || !/^\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?$/.test(version)) throw Error('A versioned plugin package is required.');
   const { config, license, icon } = loadReleaseConfig(sourceRoot, configPath);
   const origin = environment === 'staging' ? 'https://staging-agent.cloud' : 'https://agent.cloud';
@@ -67,7 +66,6 @@ export function buildPackage({ environment = 'production', out, sourceRoot = pac
   shared.set('LICENSE-STATUS.md', licenseStatus);
   if (license) shared.set('LICENSE', license);
   if (icon) shared.set(icon.path, icon.bytes);
-  shared.set('references/starters.json', json(starters));
   // Claude Code asks before reading any file outside the working directory, the plugin's own included, so each
   // skill carries the references it links to. The reference files still ship for people and other clients.
   const inline = files => { for (const skill of ['setup', 'build-and-host', 'manage-app']) {

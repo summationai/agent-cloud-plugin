@@ -1,9 +1,9 @@
 {
   "name": "agent-cloud",
-  "version": "0.3.22",
+  "version": "0.3.23",
   "environment": "production",
   "repository": "https://github.com/summationai/agent-cloud-plugin",
-  "bundle_sha256": "933c4b1a42921cff376798f4768ea0f50eb2e24491244bf76368a047dd03757d",
+  "bundle_sha256": "5c923fb934397244365d339029f52f2b7cbdffc31d926907dd5066b74a562678",
   "license": "Apache-2.0",
   "targets": [
     "openai",

@@ -1,5 +1,5 @@
 {
-  "version": "0.3.22",
+  "version": "0.3.23",
   "environment": "production",
   "repository": "https://github.com/summationai/agent-cloud-plugin",
   "generated": true,
@@ -7,24 +7,24 @@
     {
       "target": "combined",
       "valid": true,
-      "files": 22,
-      "version": "0.3.22",
+      "files": 21,
+      "version": "0.3.23",
       "protocol_version": "2026-10-27",
       "environment": "production"
     },
     {
       "target": "openai",
       "valid": true,
-      "files": 18,
-      "version": "0.3.22",
+      "files": 17,
+      "version": "0.3.23",
       "protocol_version": "2026-10-27",
       "environment": "production"
     },
     {
       "target": "claude",
       "valid": true,
-      "files": 19,
-      "version": "0.3.22",
+      "files": 18,
+      "version": "0.3.23",
       "protocol_version": "2026-10-27",
       "environment": "production"
     }

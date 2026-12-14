@@ -51,7 +51,7 @@ test('PLG-1, PLG-29, PLG-30: one public repository and both submission ZIPs run 
     const target = zip.endsWith('openai.zip') ? 'openai' : 'claude', folder = join(dir, `extracted-${target}`);
     const files = extract(zip, folder, target);
     assert.equal(validateTarget(readArtifactDirectory(folder), target).valid, true);
-    for (const path of ['CLIENTS.md', 'ACCEPTANCE.md', 'references/starters.json']) assert.deepEqual(files.get(path), combined.get(path), path);
+    for (const path of ['CLIENTS.md', 'ACCEPTANCE.md']) assert.deepEqual(files.get(path), combined.get(path), path);
     // The OpenAI portal connects one MCP server, so its ZIP leaves the canvas out; Claude's keeps it.
     for (const path of ['skills/canvas/SKILL.md', 'agents/canvas-builder.md']) assert.deepEqual(files.get(path), target === 'openai' ? undefined : combined.get(path), path);
     if (target === 'claude') {

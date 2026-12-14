@@ -1,6 +1,6 @@
 {
   "name": "agent-cloud",
-  "version": "0.3.22",
+  "version": "0.3.23",
   "environment": "production",
   "target": "combined",
   "repository": "https://github.com/summationai/agent-cloud-plugin",
@@ -15,7 +15,7 @@
   },
   "files": {
     ".claude-plugin/plugin.json": {
-      "sha256": "71a0eda90e24f28c1defa4deb5c729492fd2f71811abc12b5880de2b428a0cc5",
+      "sha256": "af4200e5a8eab89cf6ce7291c0bf4b0779739fdad518085e3b5f7fd26a7ecfbf",
       "bytes": 1010
     },
     ".mcp.json": {
@@ -39,12 +39,12 @@
       "bytes": 98
     },
     "README.md": {
-      "sha256": "53ca3d8c3320cad423c77a18d8794b4f42e53e2558af2e9fa5f610f61b27ee98",
-      "bytes": 6560
+      "sha256": "10ab69cb625abb69183b3a49340b9973202dbb21c9772646a578e2b260de23c2",
+      "bytes": 6539
     },
     "agents/canvas-builder.md": {
-      "sha256": "fa6ff9d4fa741fc2c39f304fd6c11210a46697bd5f4261360a88c8b093a41c40",
-      "bytes": 1151
+      "sha256": "f02b9f1bd73866343b0d884d8a0f98c421d4cc3a1cef9cfce33e7cdf507923d3",
+      "bytes": 1311
     },
     "assets/icon.png": {
       "sha256": "59bbe05aafa8da2d737863c59d0ec45077d5ccf2beb7c1f9c211e22a1dc81861",
@@ -55,7 +55,7 @@
       "bytes": 299
     },
     "plugin.json": {
-      "sha256": "7f40789575e4ca4bff71775552f5260d3bff0e77d109ec938b5a0c9a8283c6c3",
+      "sha256": "f05d8f94fde08213627a51791245dabc465b7646b99fe29c9fcaf0a920d5e78e",
       "bytes": 1781
     },
     "references/connection.md": {
@@ -67,36 +67,32 @@
       "bytes": 1847
     },
     "references/local-publishing.md": {
-      "sha256": "eb9d826f853135702f8d793101bf73d5832ad9c17326d590eea10c88408292b0",
-      "bytes": 5832
-    },
-    "references/starters.json": {
-      "sha256": "b1e4d5046feeed814260d47b403842f686fb1bb04985ed8bbc25e24bd9c58eaf",
-      "bytes": 399
+      "sha256": "71e39cafeea8e3f38e72b440e9842ae8dacc97595a75c19d9cd06716530bc230",
+      "bytes": 7757
     },
     "references/why-agent-cloud.md": {
-      "sha256": "71cc65dca2829313b5cbbd764bade6dc0fdea1410f34e2462e686ff4f90f1969",
-      "bytes": 3888
+      "sha256": "b2a6086134367acd0bb856e1b0fa0ffaeb49f9754ee4a49b4d3b6e3cfccd70d1",
+      "bytes": 3859
     },
     "scripts/connect-codex.mjs": {
       "sha256": "f25ccb2206a2e91886cc76051b8b843470a226ed55b7cd9637dd769a1d8f3b3b",
       "bytes": 4163
     },
     "skills/build-and-host/SKILL.md": {
-      "sha256": "cd9afee0de25b63e54ff08df908847bb6e0bb8261da00424fbcd1da08956cbf6",
-      "bytes": 17934
+      "sha256": "98df586bce0ebe4974e84afd5132ff7308f4a3849e05f64b624429aacb611997",
+      "bytes": 19605
     },
     "skills/canvas/SKILL.md": {
-      "sha256": "0db4cc8540fa260298a5be1e913b30815d52a89f80ebe9eb26ca3ee8f17e9734",
-      "bytes": 2422
+      "sha256": "78ce30385cf68ac95cfea40c2259160a5f8b43829279c1ab40d5adecf0ba8ee7",
+      "bytes": 2604
     },
     "skills/manage-app/SKILL.md": {
       "sha256": "1b46b7db23f2fa67cf4d735ab0461aca28ab5430a031a508642ccf156868906d",
       "bytes": 7595
     },
     "skills/setup/SKILL.md": {
-      "sha256": "3482829b383c1249d3730d58bc45a6df545705070e526f47b2ab3266ad1accb1",
-      "bytes": 15273
+      "sha256": "be5dd9fcc37001403b4705eb3b2eb159020253cd5389451e2d27119d9e6fd76c",
+      "bytes": 15244
     }
   }
 }
