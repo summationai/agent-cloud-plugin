@@ -17,7 +17,7 @@ npm run check:generated
 - `skills/`, `references/` and `scripts/connect-codex.mjs` are the maintained workflow/helper sources.
 - `content/` contains the documentation templates shared by generated outputs.
 - `release.config.json` controls the one public repository, marketplace/publisher metadata, listing resources and licensing. Configured source assets live under `release-assets/`.
-- `pins.json` records the public starter archive/digest and supported management protocol version. Update these deliberately when compatibility is qualified; generated helpers do not import another repository.
+- `pins.json` records the supported management protocol version. Update it deliberately when compatibility is qualified; generated helpers do not import another repository.
 - `scripts/build.mjs`, `release-config.mjs`, `validate.mjs` and `generated.mjs` are the complete readable build/config/validation tools. `schemas/` contains the pinned public portable schemas. `test/` includes package, helper, release and source/drift tests.
 - `package.json` owns the shared version and toolchain. `package-lock.json` is standalone and pins public registry dependencies. After dependency/version changes, update and commit both files.
 - `plugins/agent-cloud/` (Codex's install tree), `claude/agent-cloud/` (Claude's install tree, without the Codex helper), both root marketplace catalogs and the root consumer/release documentation are generated installation files committed for Git-based client installation. Do not edit those copies by hand. `dist/` and `node_modules/` are ignored.

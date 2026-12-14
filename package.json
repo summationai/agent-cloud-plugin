@@ -1,6 +1,6 @@
 {
   "name": "@agentcloud/plugins",
-  "version": "0.3.22",
+  "version": "0.3.23",
   "private": true,
   "type": "module",
   "description": "Shared agent.cloud workflows and Claude/Codex plugin packages",
@@ -19,7 +19,6 @@
     "build": "node scripts/build.mjs",
     "build:staging": "node scripts/build.mjs --staging",
     "validate": "node scripts/validate.mjs",
-    "verify:pins": "node scripts/validate.mjs pins",
     "test": "node --test test/*.test.ts",
     "typecheck": "tsc -p tsconfig.json",
     "check:generated": "node scripts/generated.mjs",

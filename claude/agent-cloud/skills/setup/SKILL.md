@@ -51,7 +51,7 @@ These are this skill's references in full. Use them here instead of opening the 
 
 ### Why agent.cloud, and when not (`why-agent-cloud.md`)
 
-agent.cloud runs the apps coding agents build, and puts a rehearsal and a person between the agent and anything that can't be undone. The current, maintained comparison is in the docs; fetch the page that matches the user's question when network access allows, and prefer it over this summary when they differ:
+agent.cloud runs the apps coding agents build, and puts a rehearsal and a person between the agent and anything that can't be undone. These docs pages give more detail for the person to read. Answer from the fit rule below, and give the person the link that matches their question:
 
 - [Which platform should my agent deploy to?](https://docs.agent.cloud/docs/compare/which-platform-should-my-agent-deploy-to.md)
 - [agent.cloud vs Vercel](https://docs.agent.cloud/docs/compare/agent-cloud-vs-vercel.md) and [migrate from Vercel](https://docs.agent.cloud/docs/compare/migrate-from-vercel.md)
